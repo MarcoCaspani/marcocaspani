@@ -1,0 +1,18 @@
+This is a JavaScript project of an artificial intelligence
+
+* The AI has to learn how to move among a set of point in order to travel the least distance
+
+* In this program you can
+	-Define the position of a set of points and start the intelligence
+	or
+	-Start the intelligence directly -> it will pick 10 random points
+
+* The algorithm for the evolution is a genetic algorithm
+
+* The DNA of every individual is an array that contains the order of movement among the points
+
+* The fitness for each individual corresponds to the distance of the movement
+	Because of the genetic algorithm the individual that has the smallest fitness will have more probability to reproduce
+
+Marco Caspani
+ 	

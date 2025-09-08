@@ -1,0 +1,7 @@
+This project contains the code for the game of Pong
+
+* You can play in 2 by using the keys A-W and P-L
+
+* The score are logged into the console
+
+Marco Caspani

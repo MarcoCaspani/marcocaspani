@@ -1,0 +1,20 @@
+This is a JavaScript project of an artificial intelligence
+
+* The AI has to learn how to write a typed sentence through an evolution process
+
+* In this program you can
+	-Type the sentence the AI will have to write
+	-Determine the mutation rate of the population
+	-Start/Reset the AI
+
+* The algorithm for the evolution is a genetic algorithm
+
+* The DNA of every individual is an array that contains the attempt to write the sentence:
+	In this case the genotype for each individual is equal to the phenotype
+
+* The fitness for each individual corresponds to the number of right characters in the right position
+	Because of the genetic algorithm the individual that has the greatest fitness will have more probability to reproduce
+
+Marco Caspani
+
+ 	

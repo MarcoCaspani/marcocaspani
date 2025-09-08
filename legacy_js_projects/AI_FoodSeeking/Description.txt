@@ -1,0 +1,30 @@
+This is a JavaScript project of an artificial intelligence
+
+* The AI has to learn to survive in the environment by eating food and avoiding poison
+
+* This program is an automatic simulation of how the individuals behave.
+For each individual:
+	-The green circle represents the perception of food
+	-The red circle represents the perception of poison
+	-The green line represents the attraction/repulsion strength for food
+	-The red line represents the attraction/repulsion strength for poison
+	
+	If the line points ahead of the vehicle it represents an attraction
+	If the line points behind the vehicle it represents a repulsion
+
+* The algorithm for the evolution is a genetic algorithm
+
+* The DNA of every individual contains the values of
+	-Food perception
+	-Poison perception
+	-Food attraction/repulsion
+	-Poison attraction/repulsion
+
+* Instead of a periodic reproduction every individual performs an asexual reproduction if it has enough health (If it eats enough food and not poison)
+
+* If an individual does not have health greater than 0 it dies leaving the system
+
+Marco Caspani
+
+
+ 	

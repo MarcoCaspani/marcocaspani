@@ -1,0 +1,5 @@
+This project is a graphical representation of the profile of a planet orbiting around the sun.
+
+Made with p5.js
+
+Marco Caspani

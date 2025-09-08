@@ -1,0 +1,37 @@
+/* 320px — 480px: Mobile devices
+481px — 768px: iPads, Tablets
+769px — 1024px: Small screens, laptops
+1025px — 1200px: Desktops, large screens
+1201px and more —  Extra large screens, TV */
+
+/* all */
+body {
+  font-family: 'Open Sans', sans-serif;
+  color: #0A0A0A;
+}
+
+.has-background-nickel {
+  background-color: #6E7071;
+}
+.has-background-cultured {
+  background-color: #F1F1F1;
+}
+.has-background-gainsboro {
+  background-color: #E0E0E0;
+}
+.has-background-greyweb {
+  background-color: #797B7C;
+}
+.has-text-rich-black {
+  color: #0A0A0A;
+}
+
+select { direction: rtl; }
+
+/* .column {
+  display: flex;
+  flex-direction: row; 
+  align-items: stretch;
+} */
+
+.mb-medium { margin-bottom: 1.5rem }

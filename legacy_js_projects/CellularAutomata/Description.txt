@@ -1,0 +1,7 @@
+This code allows to compute a 1-dimensional cellular automata
+
+Theory: http://mathworld.wolfram.com/ElementaryCellularAutomaton.html
+
+	In the interface of the program you can type the rule number for the cellular automata computation and compute the 2D representation
+
+Marco Caspani

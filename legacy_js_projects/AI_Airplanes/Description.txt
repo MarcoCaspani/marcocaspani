@@ -1,0 +1,20 @@
+This is a JavaScript project of an artificial intelligence
+
+* The AI has to learn to go from a starting-point (A square situated on the left side of the screen) to and end-point (A square situated on the right side of the screen) trying to avoid obstacles
+
+* In this program you can
+	-Change shape of the individuals of the population
+	-Change starting-point position
+	-Change end-point position
+	-Add new obstacles
+	-Remove obstacles
+
+* The algorithm for the evolution is a genetic algorithm
+
+* The DNA of every individual is an array of acceleration vectors for every point on the screen. Every vehicle moves on the screen thanks to these accelerations
+
+* The fitness for each individual is calculated from the distance to the target and the order it reached it
+
+Marco Caspani
+
+ 	

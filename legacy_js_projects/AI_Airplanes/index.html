@@ -1,0 +1,128 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+
+  <style>
+      .width{
+        width: 640px;
+      }
+  </style>
+
+  <script language="javascript" type="text/javascript" src="libraries/p5.js"></script>
+  <script language="javascript" type="text/javascript" src="libraries/p5.dom.js"></script>
+  <script language="javascript" type="text/javascript" src="AI_Airplanes.js"></script>
+  <script language="javascript" type="text/javascript" src="Population.js"></script>
+  <script language="javascript" type="text/javascript" src="Airplane.js"></script>
+  <script language="javascript" type="text/javascript" src="DNA.js"></script>
+  <script language="javascript" type="text/javascript" src="Obstacle.js"></script>
+  <!-- This line removes any default padding and style.
+       You might only need one of these values set. -->
+  <style> body {padding: 0; margin: 0;} </style>
+</head>
+
+<body>
+  <div class="width" height="480px" id="canvasContainer"></div>
+
+  <br>
+
+  <input type="button" id="startstopbutton" name="startstopbutton" value="Stop" style="width:60px" onclick="startstopIntelligence()">
+  &nbsp;&nbsp;&nbsp;
+  <input type="button" id="resetbutton" name="resetbutton" value="Reset" style="width:60px" onclick="resetIntelligence()">
+  &nbsp;&nbsp;&nbsp;
+  <input type="button" id="removeobstacles" name="removeobstacles" value="Remove all obstacles" onclick="removeAllObstacles()">
+
+  <div class="width" id="airplanesShape">
+    <h3>Shape</h3>
+    <table>
+      <tr>
+        <td style="vertical-align: top; width:30px;">
+          <input type="radio" name="shapeAirplane" id="shapeAirplane1" value="1" onclick="changeShape(0);">
+        </td>
+        <td>
+          <p>
+            None (Intelligence develops faster)
+          </p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: top;">
+          <input type="radio" name="shapeAirplane" id="shapeAirplane2" value="2" onclick="changeShape(1);">
+        </td>
+        <td>
+          <p>
+            Circle (You can see the airplane objects as circles)
+          </p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: top;">
+          <input type="radio" name="shapeAirplane" id="shapeAirplane3" value="3" onclick="changeShape(2);" checked>
+        </td>
+        <td>
+          <p>
+            Airplane (Intelligence develops slower but you see correct graphic representation of the airplanes)
+          </p>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="width">
+    <h3>Mouse control</h3>
+    <table>
+      <tr>
+        <td style="vertical-align: top; width:30px;">
+          <input type="radio" name="obstaclesControl" id="obstaclesControl1" value="1" onclick="mouseControl(0);" checked>
+        </td>
+        <td>
+          <p>
+            None
+          </p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: top;">
+          <input type="radio" name="obstaclesControl" id="obstaclesControl2" value="2" onclick="mouseControl(1);">
+        </td>
+        <td>
+          <p>
+            Move start position (click)
+          </p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: top;">
+          <input type="radio" name="obstaclesControl" id="obstaclesControl3" value="3" onclick="mouseControl(2);">
+        </td>
+        <td>
+          <p>
+            Move target position (click)
+          </p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: top;">
+          <input type="radio" name="obstaclesControl" id="obstaclesControl3" value="3" onclick="mouseControl(3);">
+        </td>
+        <td>
+          <p>
+            Add obstacles (drag)
+          </p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: top;">
+          <input type="radio" name="obstaclesControl" id="obstaclesControl4" value="4" onclick="mouseControl(4);">
+        </td>
+        <td>
+          <p>
+            Remove obstacles (click)
+          </p>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <br>
+</body>
+</html>
